@@ -1,0 +1,13 @@
+kind: Pod
+apiVersion: v1
+metadata:
+ name: testp1
+ labels:
+  env: development
+  class: pods
+
+spec:
+ containers:
+  - name: pod1
+    image: ubuntu
+    command: ["/bin/bash", "-c", "while true; do echo Hello-Moto; sleep 5 ; done"]
